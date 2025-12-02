@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse-Fansite</title>
+    <link rel="icon" type="image/x-icon" href="image/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="image/logo.png" class="imagelogo">
+            <span>ECLIPSE</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#member">Member</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <div class="content-wrapper">
+
+        <section id="about" class="about-section">
+            <img src="image/logo.png" class="img">
+            <h1>Eclipse</h1>
+            <em>ความรักและความปรารถนา</em>
+        </section>
+
+        <section id="member" class="member-section">
+            <h2>Member</h2>
+
+            <div class="member-grid">
+
+                <div class="member-box member-selene">
+                    <div class="member-info">
+                        <h3>Selene</h3>
+                        <p>ราชินีแห่งจันทรา</p>
+                        <p>Birthday : July 20 </p>
+                        <p>Debut : Sep 6 2564</p>
+                    </div>
+                    <img src="image/selene.jpg" class="member-image">
+                </div>
+
+                <div class="member-box member-solar">
+                    <div class="member-info">
+                        <h3>Solar</h3>
+                        <p>ธิดาดวงตะวัน</p>
+                        <p>Birthday May 3</p>
+                        <p>Debut : Sep 5, 2564</p>
+                    </div>
+                    <img src="image/solar.jpg" class="member-image">
+                </div>
+
+                <div class="member-box member-zekai">
+                    <div class="member-info">
+                        <h3>Zekai</h3>
+                        <p>ผู้ปกครองอารยธรรมแห่งโลก</p>
+                        <p>Birthday: April 22 </p>
+                        <p>Debut : Sep 4, 2564</p>
+                    </div>
+                    <img src="image/zekai.jpg" class="member-image">
+                </div>
+
+                <div class="member-box member-zenith">
+                    <div class="member-info">
+                        <h3>Zenith</h3>
+                        <p>ดาวตกผู้พเนจร</p>
+                        <p>Birthday : July 7</p>
+                        <p>Debut : Sep 6, 2564</p>
+                    </div>
+                    <img src="image/zenith.jpg" class="member-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h4>Projects</h4>
+
+            <div class="video-section">
+                <h5>Original Song</h5>
+
+                <div class="video-grid2">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/cLLX_uuNrhI?si=k2hYbX32nRRtwuKE" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/0uO-tbh2csQ?si=NpfPA-xkrIy81bCo" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <h6>Series D</h6>
+                <div class="video-grid4">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/8lY8vsw2btQ?si=WLNdd5TNwEmXjYeT" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/6CbH6mUVPiw?si=L38zD2_fMa3HI8Fl" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/sJEJBGSJTe0?si=NH8YAzPKR_hSdmpy" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/8gZ5BbO0MC8?si=xss9JOVzHB3RdiYv&amp;controls=0"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        const navbar = document.querySelector('.navbar');
+        let lastScrollY = window.scrollY;
+
+        window.addEventListener('scroll', () => {
+            if (lastScrollY < window.scrollY) {
+                navbar.classList.add('nav-up');
+            } else {
+                navbar.classList.remove('nav-up');
+            } lastScrollY = window.scrollY;
+        });
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
